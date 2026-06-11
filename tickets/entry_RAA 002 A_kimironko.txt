@@ -1,0 +1,9 @@
+========================================
+   KIGALI CITY SMART PARKING - ENTRY
+========================================
+Plate Number : RAA 002 A
+Zone : kimironko
+Entry Time   : 02:30
+Status       : PARKED
+----------------------------------------
+Keep this ticket for exit processing.

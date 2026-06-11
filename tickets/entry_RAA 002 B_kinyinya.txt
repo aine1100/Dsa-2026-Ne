@@ -1,0 +1,9 @@
+========================================
+   KIGALI CITY SMART PARKING - ENTRY
+========================================
+Plate Number : RAA 002 B
+Zone : kinyinya
+Entry Time   : 10:30
+Status       : PARKED
+----------------------------------------
+Keep this ticket for exit processing.
