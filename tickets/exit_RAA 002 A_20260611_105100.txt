@@ -1,0 +1,14 @@
+========================================
+   KIGALI CITY SMART PARKING - EXIT
+========================================
+Plate: RAA 002 A
+ | Type: Car
+ | Slot: 2
+ | Zone: kimironko
+ | Entry: 02:30
+ | Exit: 04:00
+ | Billed Hours: 2
+ | Rate: 1000
+ | Total Fee: 2000 RWF
+----------------------------------------
+Thank you for using Kigali Smart Parking.

@@ -1,0 +1,6 @@
+========================================
+   KIGALI CITY SMART PARKING - EXIT
+========================================
+Plate: RAA 001 A | Type: Car | Slot: 1 | Zone: kinyinya | Entry: 05:30 | Exit: 18:05 | Billed Hours: 13 | Rate: 1000 | Total Fee: 13000 RWF
+----------------------------------------
+Thank you for using Kigali Smart Parking.
